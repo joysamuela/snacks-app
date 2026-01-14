@@ -1,0 +1,89 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.menu-section{
+  padding: 40px;
+}
+.menu-title{
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #000;
+}
+.menu-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px, 1fr));
+  gap: 30px;
+  margin: 2rem 0;
+}
+.menu-card{
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.menu-card :hover{
+  box-shadow: #b5a37a;
+}
+.menu-card h3{
+  color: #c0392b;
+  margin-bottom: 10px;
+}
+.price{
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #000;
+}
+.menu-card img{
+  width: 100%;
+  max-height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.menu-card button{
+  background: #e67e22;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.menu-card button:hover{
+  background: #d35400;
+}
+.navbar{
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
+.nav-btn{
+  padding: 10px 20px;
+  background-color: #e67e22;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: 500;
+  transition: background-color 0.3 ease;
+
+}
+.nav-btnhover{
+  background-color: #d35400;
+}
+.footer{
+  background-color: #635930;
+  color:white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+}
+.contact{
+  color: #000;
+}
+.container{
+  color:#000;
+}
+
